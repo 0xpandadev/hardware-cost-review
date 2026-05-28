@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hardware Cost Review"
+  short_description: "Check supplier quotes and should-cost"
+  default_prompt: "Use $hardware-cost-review to assess a supplier manufacturing quote, identify red flags, build a should-cost range, and draft supplier questions plus a negotiation memo."
+
+policy:
+  allow_implicit_invocation: true
